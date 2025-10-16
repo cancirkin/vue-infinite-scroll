@@ -1,0 +1,15 @@
+@use '../abstracts/sizes' as *;
+
+.blog-card {
+  border: 1px solid #eee;
+  border-radius: $size-4;
+
+  &__title {
+    font-size: $size-6;
+  }
+
+  &__body {
+    font-size: $size-4;
+    color: #333;
+  }
+}
